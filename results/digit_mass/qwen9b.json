@@ -1,0 +1,6 @@
+{
+ "model": "Qwen/Qwen3.5-9B",
+ "n": 120,
+ "digit_mass_mean": 0.9993222017464433,
+ "digit_mass_min": 0.9979150305441099
+}

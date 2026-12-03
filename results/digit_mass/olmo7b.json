@@ -1,0 +1,6 @@
+{
+ "model": "allenai/Olmo-3-7B-Instruct",
+ "n": 120,
+ "digit_mass_mean": 0.9985413039545714,
+ "digit_mass_min": 0.9924878044316852
+}

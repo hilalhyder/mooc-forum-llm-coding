@@ -1,0 +1,10 @@
+set,posts,auc
+1,stanford dev,0.8925
+1,stanford test,0.8912
+1,upenn test,0.93
+2,stanford dev,0.9224
+2,stanford test,0.9231
+2,upenn test,0.9416
+3,stanford dev,0.8829
+3,stanford test,0.8939
+3,upenn test,0.926

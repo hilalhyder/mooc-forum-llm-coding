@@ -1,0 +1,13 @@
+set,dataset,dim,n,alpha,gap_max_prob,gap_dev_label_error,gap_dev_learned
+1,stanford,urgency,2999,0.5918,0.1163,0.4394,0.3936
+1,stanford,confusion,2999,0.4897,0.2116,0.3949,0.3552
+1,stanford,sentiment,2999,0.6566,0.2536,0.5784,0.6703
+1,upenn,urgency,3503,0.5946,-0.1024,0.4274,0.4999
+2,stanford,urgency,3000,0.6472,0.107,0.4335,0.4002
+2,stanford,confusion,3000,0.4952,0.1193,0.373,0.3779
+2,stanford,sentiment,3000,0.65,0.3017,0.6088,0.6791
+2,upenn,urgency,3503,0.6172,-0.0471,0.4093,0.4096
+3,stanford,urgency,3000,0.5736,0.1166,0.43,0.4309
+3,stanford,confusion,3000,0.5009,0.0982,0.3407,0.3604
+3,stanford,sentiment,3000,0.6486,0.2948,0.5769,0.6704
+3,upenn,urgency,3503,0.5641,-0.0563,0.4591,0.475

@@ -1,0 +1,7 @@
+model,dim,error_variance_explained_by_label,spearman_topprob_error_within_label,share_of_most_common_gold_rating
+qwen9b,urgency,0.1345,-0.0596,0.2314
+qwen9b,confusion,0.1236,-0.1384,0.5288
+qwen9b,sentiment,0.2768,-0.0996,0.5595
+olmo7b,urgency,0.2464,-0.1004,0.2313
+olmo7b,confusion,0.2735,-0.1269,0.5287
+olmo7b,sentiment,0.2914,0.0416,0.5597

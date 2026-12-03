@@ -1,0 +1,13 @@
+coder,budget,recall
+upenn_qwen9b_fewshot_test_dist,5,0.6133
+upenn_qwen9b_fewshot_test_dist,10,0.78
+upenn_qwen9b_fewshot_test_dist,20,0.9533
+upenn_olmo7b_fewshot_test_dist,5,0.2167
+upenn_olmo7b_fewshot_test_dist,10,0.36
+upenn_olmo7b_fewshot_test_dist,20,0.6467
+tfidf,5,0.4033
+tfidf,10,0.66
+tfidf,20,0.88
+oracle,5,0.8267
+oracle,10,1.0
+oracle,20,1.0

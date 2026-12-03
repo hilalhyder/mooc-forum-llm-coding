@@ -1,0 +1,4 @@
+dim,n,max_abs_diff_expected_rating,spearman
+urgency,500,0.0103,0.9999
+confusion,500,0.0188,1.0
+sentiment,500,0.0095,1.0

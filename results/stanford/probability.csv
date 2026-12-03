@@ -1,0 +1,16 @@
+coder,dim,ece,positive_rate,raw_ratings_3_or_4
+stanford_qwen9b_zeroshot_test_dist,urgency,0.0317,0.1901,0.8763
+stanford_qwen9b_zeroshot_test_dist,confusion,0.0106,0.1501,0.8129
+stanford_qwen9b_zeroshot_test_dist,sentiment,0.0256,0.2958,0.4725
+stanford_qwen9b_fewshot_test_dist,urgency,0.0345,0.1901,0.9066
+stanford_qwen9b_fewshot_test_dist,confusion,0.0164,0.1501,0.7949
+stanford_qwen9b_fewshot_test_dist,sentiment,0.012,0.2958,0.4518
+stanford_qwen9b_fewshot_test_samples,urgency,0.0333,0.1901,0.14
+stanford_qwen9b_fewshot_test_samples,confusion,0.015,0.1501,0.4802
+stanford_qwen9b_fewshot_test_samples,sentiment,0.0095,0.2958,0.4075
+stanford_olmo7b_zeroshot_test_dist,urgency,0.0214,0.1903,0.144
+stanford_olmo7b_zeroshot_test_dist,confusion,0.0217,0.1503,0.8903
+stanford_olmo7b_zeroshot_test_dist,sentiment,0.0308,0.2957,0.082
+stanford_olmo7b_fewshot_test_dist,urgency,0.0112,0.1903,0.2143
+stanford_olmo7b_fewshot_test_dist,confusion,0.0277,0.1503,0.8983
+stanford_olmo7b_fewshot_test_dist,sentiment,0.0294,0.2957,0.0743

@@ -1,0 +1,83 @@
+{
+ "n_posts_per_dataset": 200,
+ "span_words": 20,
+ "indexes": {
+  "v4_olmo-2-0325-32b-instruct_llama": {
+   "corpus": "OLMo 2 full training data (pre-, mid- and post-training)",
+   "failed_queries": 0,
+   "stanford_posts_found": 1,
+   "stanford_shuffled_found": 0,
+   "upenn_posts_found": 0,
+   "upenn_shuffled_found": 0,
+   "positive_controls_found": 4,
+   "positive_controls_total": 4,
+   "file_headers_found": 0
+  },
+  "v4_olmo-mix-1124_llama": {
+   "corpus": "OLMo-mix-1124 (OLMo 2 pre-training)",
+   "failed_queries": 0,
+   "stanford_posts_found": 1,
+   "stanford_shuffled_found": 0,
+   "upenn_posts_found": 0,
+   "upenn_shuffled_found": 0,
+   "positive_controls_found": 4,
+   "positive_controls_total": 4,
+   "file_headers_found": 0
+  },
+  "v4_dclm-baseline_llama": {
+   "corpus": "DCLM-baseline (filtered Common Crawl)",
+   "failed_queries": 0,
+   "stanford_posts_found": 1,
+   "stanford_shuffled_found": 0,
+   "upenn_posts_found": 0,
+   "upenn_shuffled_found": 0,
+   "positive_controls_found": 4,
+   "positive_controls_total": 4,
+   "file_headers_found": 0
+  },
+  "v4_dolma-v1_7_llama": {
+   "corpus": "Dolma 1.7",
+   "failed_queries": 0,
+   "stanford_posts_found": 1,
+   "stanford_shuffled_found": 0,
+   "upenn_posts_found": 2,
+   "upenn_shuffled_found": 0,
+   "positive_controls_found": 4,
+   "positive_controls_total": 4,
+   "file_headers_found": 0
+  },
+  "v4_rpj_llama_s4": {
+   "corpus": "RedPajama",
+   "failed_queries": 0,
+   "stanford_posts_found": 1,
+   "stanford_shuffled_found": 0,
+   "upenn_posts_found": 0,
+   "upenn_shuffled_found": 0,
+   "positive_controls_found": 4,
+   "positive_controls_total": 4,
+   "file_headers_found": 0
+  },
+  "v4_piletrain_llama": {
+   "corpus": "The Pile (train)",
+   "failed_queries": 0,
+   "stanford_posts_found": 1,
+   "stanford_shuffled_found": 0,
+   "upenn_posts_found": 0,
+   "upenn_shuffled_found": 0,
+   "positive_controls_found": 4,
+   "positive_controls_total": 4,
+   "file_headers_found": 0
+  },
+  "v4_c4train_llama": {
+   "corpus": "C4 (train)",
+   "failed_queries": 0,
+   "stanford_posts_found": 1,
+   "stanford_shuffled_found": 0,
+   "upenn_posts_found": 0,
+   "upenn_shuffled_found": 0,
+   "positive_controls_found": 3,
+   "positive_controls_total": 4,
+   "file_headers_found": 0
+  }
+ }
+}

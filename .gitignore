@@ -1,0 +1,14 @@
+# Learners' posts and everything that refers to single posts stay private
+data/
+runs/
+*.jsonl
+*.npz
+*.zip
+results/contamination/hits.csv
+
+# Local files
+paper/
+.venv/
+.env
+__pycache__/
+.pytest_cache/

@@ -1,0 +1,49 @@
+dataset,model,dim,signal,kept_mae,kept_alpha,kept_top_labels,pos_to_human,combined_alpha
+stanford,qwen9b,urgency,random,0.9364,0.591,0.649,0.4997,0.7936
+stanford,qwen9b,urgency,trivial,0.7894,0.1734,1.0,0.7971,0.8415
+stanford,qwen9b,urgency,max_prob,0.847,0.432,0.868,0.7404,0.8267
+stanford,qwen9b,urgency,dev_label_error,0.653,0.0931,0.9813,0.9386,0.8884
+stanford,qwen9b,urgency,dev_learned,0.689,0.382,0.8287,0.8614,0.8794
+stanford,qwen9b,urgency,all posts (no hand-off),0.9355,0.5918,,,
+stanford,qwen9b,confusion,random,0.3889,0.4857,0.8858,0.499,0.7516
+stanford,qwen9b,confusion,trivial,0.3034,-0.0711,1.0,0.7472,0.7873
+stanford,qwen9b,confusion,max_prob,0.319,0.5667,0.926,0.5711,0.797
+stanford,qwen9b,confusion,dev_label_error,0.26,-0.0878,1.0,0.8356,0.8296
+stanford,qwen9b,confusion,dev_learned,0.275,-0.059,1.0,0.76,0.8111
+stanford,qwen9b,confusion,all posts (no hand-off),0.3883,0.4897,,,
+stanford,qwen9b,sentiment,random,0.3637,0.6563,0.8642,0.5004,0.8208
+stanford,qwen9b,sentiment,trivial,0.1948,-0.0017,1.0,0.8039,0.8938
+stanford,qwen9b,sentiment,max_prob,0.29,0.6328,0.9467,0.5536,0.8608
+stanford,qwen9b,sentiment,dev_label_error,0.153,-0.0025,1.0,0.7937,0.9247
+stanford,qwen9b,sentiment,dev_learned,0.1323,-0.0002,1.0,0.8467,0.9428
+stanford,qwen9b,sentiment,all posts (no hand-off),0.3641,0.6566,,,
+stanford,olmo7b,urgency,random,1.3955,0.1564,0.6335,0.5004,0.5772
+stanford,olmo7b,urgency,trivial,1.1491,0.0298,1.0,0.4373,0.6137
+stanford,olmo7b,urgency,max_prob,1.4527,0.1862,0.5193,0.5902,0.587
+stanford,olmo7b,urgency,dev_label_error,1.0607,0.0281,0.9333,0.5622,0.6451
+stanford,olmo7b,urgency,dev_learned,0.9947,0.1977,0.798,0.5919,0.7086
+stanford,olmo7b,urgency,all posts (no hand-off),1.3978,0.1541,,,
+stanford,olmo7b,confusion,random,0.4949,0.2049,0.8956,0.502,0.6157
+stanford,olmo7b,confusion,trivial,0.3412,-0.0378,1.0,0.6288,0.7405
+stanford,olmo7b,confusion,max_prob,0.336,0.0342,0.9813,0.7494,0.7673
+stanford,olmo7b,confusion,dev_label_error,0.3067,-0.0612,1.0,0.7206,0.7848
+stanford,olmo7b,confusion,dev_learned,0.3,-0.0406,1.0,0.694,0.7897
+stanford,olmo7b,confusion,all posts (no hand-off),0.4948,0.2048,,,
+stanford,olmo7b,sentiment,random,0.4447,0.5228,0.8625,0.5011,0.7482
+stanford,olmo7b,sentiment,trivial,0.2457,-0.0019,1.0,0.7609,0.8497
+stanford,olmo7b,sentiment,max_prob,0.503,0.5731,0.7787,0.4397,0.7283
+stanford,olmo7b,sentiment,dev_label_error,0.2463,-0.0032,1.0,0.7689,0.8567
+stanford,olmo7b,sentiment,dev_learned,0.2033,-0.0076,1.0,0.823,0.8906
+stanford,olmo7b,sentiment,all posts (no hand-off),0.4443,0.5243,,,
+upenn,qwen9b,urgency,random,0.9074,0.5957,0.5873,0.4976,0.7837
+upenn,qwen9b,urgency,trivial,0.8181,0.089,1.0,0.9041,0.8164
+upenn,qwen9b,urgency,max_prob,0.9463,0.3567,0.8174,0.7567,0.7651
+upenn,qwen9b,urgency,dev_label_error,0.524,0.1957,1.0,0.9767,0.9038
+upenn,qwen9b,urgency,dev_learned,0.593,0.3359,0.895,0.94,0.8845
+upenn,qwen9b,urgency,all posts (no hand-off),0.9086,0.5946,,,
+upenn,olmo7b,urgency,random,1.4527,0.0896,0.6075,0.4976,0.5117
+upenn,olmo7b,urgency,trivial,1.1045,0.0791,1.0,0.5288,0.6631
+upenn,olmo7b,urgency,max_prob,1.7197,0.0289,0.4595,0.48,0.4313
+upenn,olmo7b,urgency,dev_label_error,0.8818,0.1636,0.9435,0.68,0.7244
+upenn,olmo7b,urgency,dev_learned,0.9589,0.256,0.7374,0.6567,0.7241
+upenn,olmo7b,urgency,all posts (no hand-off),1.4525,0.0886,,,
