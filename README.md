@@ -42,6 +42,7 @@ breaks are enough for the warning and should matter little, but we have not test
 | Table 4 (hand-off) | `handoff/handoff.csv` |
 | Table 5 (number of labelled posts) | `label_budget/repeats.csv` |
 | Table 6 (few-shot examples) | `fewshot_sets/` |
+| Section 5.5, AUC of each example set on the development posts | `fewshot_sets/ranking.csv` (rows `stanford dev`) |
 | Figure 1 (domains) | `stanford/agreement_by_domain.csv` |
 | Figure 2 (risk and coverage) | `stanford/risk_coverage.csv` |
 | Contamination check, digit probabilities | `contamination/summary.json`, `digit_mass/` |
